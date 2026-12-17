@@ -61,6 +61,7 @@ fn config(provider: ProviderChoice, auth: ProviderAuth, base_url: String) -> Pro
         reasoning_effort: None,
         extra_headers: ExtraHeaders::parse(["x-gateway-key: gateway-secret"]).expect("valid"),
         request_metadata_headers: false,
+        temperature: None,
     }
 }
 

@@ -59,6 +59,7 @@ async fn captured_request(headers: ExtraHeaders) -> Request {
         reasoning_effort: None,
         extra_headers: headers,
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -163,6 +164,7 @@ async fn openrouter_app_headers_reach_the_provider_request() {
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -212,6 +214,7 @@ async fn an_operator_base_url_redirects_the_opencode_provider() {
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -272,6 +275,7 @@ async fn factory_opencode_chat_completions_sends_structured_response_format() {
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -327,6 +331,7 @@ async fn an_operator_base_url_redirects_the_anthropic_provider() {
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -367,6 +372,7 @@ async fn an_operator_base_url_redirects_the_openai_provider() {
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -414,6 +420,7 @@ async fn an_operator_session_header_beats_the_per_operation_default() {
         ])
         .expect("valid"),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds");
 
@@ -466,6 +473,7 @@ async fn requests_with_metadata_on(
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: true,
+        temperature: None,
     })
     .expect("provider builds");
     let operation_id = LlmOperationId::for_workload(LlmWorkload::Dream).with_subject(LlmSubject {
