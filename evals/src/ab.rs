@@ -578,6 +578,7 @@ impl From<ResolvedConfig> for ProviderConfig {
             request_metadata_headers: false,
         }
     }
+    temperature: None,
 }
 
 fn make_provider(r: ResolvedConfig) -> Result<Arc<dyn LlmProvider>> {
