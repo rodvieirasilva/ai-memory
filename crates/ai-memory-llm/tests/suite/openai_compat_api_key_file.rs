@@ -98,6 +98,7 @@ fn provider(server: &MockServer, key_file: PathBuf) -> Arc<dyn LlmProvider> {
         reasoning_effort: None,
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .expect("provider builds")
 }

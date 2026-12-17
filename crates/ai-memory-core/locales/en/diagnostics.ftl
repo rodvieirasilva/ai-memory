@@ -791,6 +791,7 @@ diag-consolidation-max-output-tokens-must-be-at = consolidation.max_output_token
 diag-consolidation-chunk-input-tokens-cannot-exceed = consolidation.chunk_input_tokens ({ $chunk }) cannot exceed consolidation.max_input_tokens ({ $max })
 diag-consolidation-chunk-input-tokens-must-leave-at = consolidation.chunk_input_tokens must leave at least { $minimum } characters for a map stage ({ $chunk } tokens at input_token_safety_margin = { $margin } gives { $chars }); raise chunk_input_tokens or input_token_safety_margin
 diag-llm-timeout-secs-must-be-at-least = llm_timeout_secs must be at least 1 second (got { $value0 }); AI_MEMORY_LLM_TIMEOUT_SECS is read in seconds
+diag-llm-temperature-must-be-between = llm_temperature must be between 0.0 and 2.0 (got { $value0 }); AI_MEMORY_LLM_TEMPERATURE
 diag-embedding-timeout-secs-must-be-at-least = embedding_timeout_secs must be at least 1 second (got 0); AI_MEMORY_EMBEDDING_TIMEOUT_SECS is read in seconds
 diag-llm-quota-cooldown-secs-must-be-between = llm_quota_cooldown_secs must be between { $min } and { $max } seconds (got { $value0 }); AI_MEMORY_LLM_QUOTA_COOLDOWN_SECS is read in seconds
 diag-rerank-overfetch-must-be-between = rerank_overfetch must be between 1 and 3 (got { $value0 }); AI_MEMORY_RERANK_OVERFETCH is the number of candidates scored per requested hit
