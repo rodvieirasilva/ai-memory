@@ -13,6 +13,13 @@ version in [`docs/changelog/`](docs/changelog/):
 
 ### Added
 
+- Added `llm_temperature` (`AI_MEMORY_LLM_TEMPERATURE`), an optional
+  temperature pinned on every LLM chat request, replacing the value each
+  workload picks. Providers that accept only their default sampling
+  temperature (OpenAI reasoning models, SubQ at `1.0`) can now be used
+  without every LLM-backed workload failing. Unset keeps the previous
+  behavior. (#2)
+
 - Added an Android aarch64 (`arm64-v8a`) release build. The
   `release-android` workflow cross-compiles the CLI with the NDK on version
   tags, attaches `ai-memory-android-aarch64.tar.gz` and its sha256 to the
