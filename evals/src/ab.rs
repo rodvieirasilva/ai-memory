@@ -576,9 +576,9 @@ impl From<ResolvedConfig> for ProviderConfig {
             // attribute harness traffic.
             extra_headers: ai_memory_llm::ExtraHeaders::default(),
             request_metadata_headers: false,
+            temperature: None,
         }
     }
-    temperature: None,
 }
 
 fn make_provider(r: ResolvedConfig) -> Result<Arc<dyn LlmProvider>> {
