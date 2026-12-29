@@ -442,6 +442,7 @@ async fn factory_built_vertex_sends_thinking_level_on_the_wire() {
         reasoning_effort: Some(ReasoningEffort::XHigh),
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .unwrap();
 

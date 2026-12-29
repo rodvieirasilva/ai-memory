@@ -846,6 +846,7 @@ mod tests {
                     reasoning_effort: Some(ReasoningEffort::High),
                     extra_headers: ExtraHeaders::parse(["x-test: routed"]).unwrap(),
                     request_metadata_headers: false,
+                    temperature: None,
                 })
                 .unwrap();
                 let operation_id = LlmOperationId::new();

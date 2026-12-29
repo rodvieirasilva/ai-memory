@@ -524,6 +524,7 @@ fn build_llm_provider(
         reasoning_effort: None,
         extra_headers: ai_memory_llm::ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     };
     ai_memory_llm::build_provider(config)
         .map_err(anyhow::Error::from)

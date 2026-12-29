@@ -576,6 +576,7 @@ impl From<ResolvedConfig> for ProviderConfig {
             // attribute harness traffic.
             extra_headers: ai_memory_llm::ExtraHeaders::default(),
             request_metadata_headers: false,
+            temperature: None,
         }
     }
 }

@@ -236,6 +236,7 @@ mod quota {
             reasoning_effort: None,
             extra_headers: ExtraHeaders::default(),
             request_metadata_headers: false,
+            temperature: None,
         })
         .expect("provider builds");
         Candidate::new(choice.name(), model, provider)

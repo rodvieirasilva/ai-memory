@@ -281,6 +281,7 @@ async fn factory_built_gemini_sends_thinking_level_and_ignores_thought_parts() {
         reasoning_effort: Some(ReasoningEffort::Low),
         extra_headers: ExtraHeaders::default(),
         request_metadata_headers: false,
+        temperature: None,
     })
     .unwrap();
 
